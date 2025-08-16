@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>esvious \ home</title>
+		<meta charset="utf-8">
+		<meta name="author" content="esvious">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link href="styles.css" rel="stylesheet">
+    </head>
+
+    <body>
+
+        <header>
+            <div>
+                <a href="index.html"><img src="e_2024_logo.png" alt="white logo" width="70px"></a>
+                <p>est. 2020</p>
+            </div>
+
+            <div class="nav-button">
+                <button class="atypical-menu-button" onclick="toggleMenu()"></button>
+
+                <nav class="full-screen-nav">
+                    <ul>
+                        <li><a href="ec.html">ETHEREAL CITY</a></li>
+                        <li><a href="poe.html">PRODUCT OF ETHER</a></li>
+                        <li><a href="abysso.html">ABYSSOPELAGIC</a></li>
+                        <li><a href="hfth.html">HOPE FOR THE HOPELESS</a></li>
+                        <li><a href="nostalgia.html">MY NOSTALGIA</a></li>
+                        <li><a href="undead.html">UNDEAD</a></li>
+                        <li><a href="projorg.html">PROJECT ORANGE</a></li>
+                        <div class="dot"></div>
+                        <p>&copy;2025 esvious</p>
+                    </ul>
+                </nav>
+        </header>
+
+        <section>
+            <div class="tv">
+  <img src="oldtv_e_800px.png" alt="old tv" class="tv-frame">
+
+  <video id="tvVideo" class="tv-screen" autoplay muted loop playsinline>
+    <source src="50percentOFF_video.mp4" type="video/mp4">
+  </video>
+
+  <button id="unmuteBtn" class="unmute-button">🔊 Unmute</button>
+</div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+    <script>
+        function toggleMenu() {
+            var button = document.querySelector('.atypical-menu-button');
+            var nav = document.querySelector('.full-screen-nav');
+            button.classList.toggle('rotate');
+            nav.classList.toggle('visible');
+        }
+
+
+        const video = document.getElementById("tvVideo");
+const unmuteBtn = document.getElementById("unmuteBtn");
+
+unmuteBtn.addEventListener("click", () => {
+  video.muted = false;
+  video.play();
+  unmuteBtn.style.display = "none";
+});
+    </script>
+
+    </body>
+</html>
